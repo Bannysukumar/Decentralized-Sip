@@ -1,0 +1,20 @@
+{
+  "name": "decentralized-sip-platform",
+  "version": "1.0.0",
+  "description": "A decentralized SIP platform for USDT and BXC tokens",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:contracts\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:contracts": "cd contracts && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "cd contracts && npm test",
+    "deploy": "cd contracts && npm run deploy"
+  },
+  "keywords": ["sip", "defi", "blockchain", "usdt", "bxc"],
+  "author": "SIP Platform",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
